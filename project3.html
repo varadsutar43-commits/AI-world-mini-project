@@ -1,0 +1,294 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benefits and Challenges of AI</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f8fc;
+    color:#333;
+}
+
+/* Navigation Bar */
+nav{
+    background:#0d47a1;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ffeb3b;
+}
+
+/* Hero */
+.hero{
+    background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1600");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+/* Main Section */
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:50px auto;
+}
+
+.title{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    color:#0d47a1;
+    margin-bottom:15px;
+}
+
+.card ul{
+    padding-left:20px;
+    line-height:2;
+}
+
+/* Conclusion */
+.conclusion{
+    margin-top:40px;
+    background:white;
+    padding:25px;
+    border-left:6px solid #0d47a1;
+    border-radius:10px;
+    box-shadow:0 5px 12px rgba(0,0,0,.1);
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Footer */
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* Scroll Button */
+#topBtn{
+    display:none;
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#0d47a1;
+    color:white;
+    border:none;
+    padding:12px 16px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:18px;
+}
+
+#topBtn:hover{
+    background:#1565c0;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    margin-top:10px;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+
+<div class="logo">AI World</div>
+
+<ul>
+<li><a href="index.html">Introduction</a></li>
+<li><a href="project2.html">Applications</a></li>
+<li><a href="project3.html">Benefits</a></li>
+<li><a href="project4.html">Types </a></li>
+<li><a href="project5.html">AI Technologies</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+<h1>Benefits and Challenges of Artificial Intelligence</h1>
+<p>Understanding the Advantages and Risks of AI Technology</p>
+</section>
+
+<div class="container" id="content">
+
+<h1 class="title">Benefits & Challenges</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>✅ Benefits of AI</h2>
+
+<ul>
+<li>Increases productivity by automating repetitive tasks.</li>
+<li>Reduces human errors and improves accuracy.</li>
+<li>Provides faster data analysis and decision-making.</li>
+<li>Enhances customer service with virtual assistants and chatbots.</li>
+<li>Creates new career opportunities in technology.</li>
+</ul>
+
+</div>
+
+<div class="card">
+<h2>⚠ Challenges of AI</h2>
+
+<ul>
+<li>Privacy and security concerns.</li>
+<li>High development and maintenance costs.</li>
+<li>Job displacement due to automation.</li>
+<li>Ethical issues and biased AI systems.</li>
+<li>Dependence on technology.</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="conclusion" id="conclusion">
+<h2 style="color:#0d47a1;">Conclusion</h2>
+<p>
+Responsible development and ethical use of Artificial Intelligence are essential to maximize its benefits while reducing its risks. By creating fair, secure, and transparent AI systems, society can enjoy technological progress while protecting privacy, employment, and human values.
+</p>
+</div>
+
+</div>
+
+<button id="topBtn" onclick="scrollTopPage()">↑</button>
+
+<footer id="footer">
+<h3>Benefits and Challenges of Artificial Intelligence</h3>
+<p><strong>Developed by Varad Avinash Sutar</strong> | ABIT | Artificial Intelligence (AI)</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+
+// Welcome Alert
+window.onload=function(){
+alert("Welcome to Benefits and Challenges of AI!");
+}
+
+// Scroll Button
+let topBtn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.body.scrollTop>250 || document.documentElement.scrollTop>250){
+topBtn.style.display="block";
+}
+else{
+topBtn.style.display="none";
+}
+
+}
+
+function scrollTopPage(){
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+}
+
+</script>
+
+</body>
+</html>
+```

@@ -1,0 +1,332 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Technologies and Future Trends</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+}
+
+/* Navigation */
+nav{
+    background:#0d47a1;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ffeb3b;
+}
+
+/* Hero Section */
+.hero{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+/* Container */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+}
+
+.title{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:30px;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0d47a1;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.7;
+}
+
+/* Future Trends */
+.future{
+    margin-top:40px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.future h2{
+    color:#0d47a1;
+    margin-bottom:20px;
+}
+
+.future ul{
+    padding-left:25px;
+    line-height:2;
+}
+
+.note{
+    margin-top:20px;
+    background:#e3f2fd;
+    border-left:5px solid #0d47a1;
+    padding:20px;
+    border-radius:8px;
+}
+
+/* Footer */
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* Scroll Button */
+#topBtn{
+    display:none;
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#0d47a1;
+    color:white;
+    border:none;
+    border-radius:50%;
+    padding:12px 16px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+#topBtn:hover{
+    background:#1565c0;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    margin-top:10px;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">AI World</div>
+
+<ul>
+<li><a href="index.html">Introduction</a></li>
+<li><a href="project2.html">Applications</a></li>
+<li><a href="project3.html">Benefits</a></li>
+<li><a href="project4.html">Types </a></li>
+<li><a href="project5.html">AI Technologies</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>AI Technologies & Future Trends</h1>
+
+<p>Exploring the Technologies Shaping Tomorrow</p>
+
+</section>
+
+<div class="container">
+
+<h1 class="title" id="technology">Key AI Technologies</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>🤖 Machine Learning</h3>
+<p>Allows computers to learn from data without being explicitly programmed, helping systems improve over time.</p>
+</div>
+
+<div class="card">
+<h3>🧠 Deep Learning</h3>
+<p>Uses artificial neural networks to recognize images, speech, videos, and complex patterns with high accuracy.</p>
+</div>
+
+<div class="card">
+<h3>💬 Natural Language Processing</h3>
+<p>Helps computers understand and communicate using human language through chatbots, translators, and virtual assistants.</p>
+</div>
+
+<div class="card">
+<h3>👁 Computer Vision</h3>
+<p>Enables machines to recognize and analyze images and videos for healthcare, security, and autonomous vehicles.</p>
+</div>
+
+<div class="card">
+<h3>🤖 Robotics</h3>
+<p>Combines AI with mechanical systems to build intelligent robots used in industries, healthcare, and space exploration.</p>
+</div>
+
+</div>
+
+<div class="future" id="future">
+
+<h2>🚀 Future Trends of AI</h2>
+
+<ul>
+<li>AI-powered Smart Cities</li>
+<li>Autonomous Vehicles</li>
+<li>AI in Healthcare Diagnostics</li>
+<li>Personalized Education</li>
+<li>AI-driven Cybersecurity</li>
+<li>Intelligent Business Automation</li>
+<li>Generative AI for Text, Images, Music, and Videos</li>
+</ul>
+
+<div class="note">
+<strong>Conclusion:</strong><br><br>
+Artificial Intelligence continues to evolve rapidly and is transforming industries across the world. Future AI technologies will create smarter systems, improve productivity, and provide innovative solutions while requiring responsible, secure, and ethical development.
+</div>
+
+</div>
+
+</div>
+
+<button id="topBtn" onclick="scrollTopPage()">↑</button>
+
+<footer id="footer">
+
+<h3>AI Technologies and Future Trends</h3>
+
+<p><strong>Developed by Varad Avinash Sutar</strong> | ABIT | Artificial Intelligence (AI)</p>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+// Welcome Message
+window.onload=function(){
+alert("Welcome to AI Technologies and Future Trends!");
+}
+
+// Scroll Button
+let topBtn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.body.scrollTop>250 || document.documentElement.scrollTop>250){
+topBtn.style.display="block";
+}
+else{
+topBtn.style.display="none";
+}
+
+}
+
+function scrollTopPage(){
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html>
+```
