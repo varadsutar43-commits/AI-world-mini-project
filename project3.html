@@ -252,7 +252,14 @@ Responsible development and ethical use of Artificial Intelligence are essential
 </div>
 
 <button id="topBtn" onclick="scrollTopPage()">↑</button>
-
+<script type="module" src="https://cdn.landbot.io/landbot-3/landbot-3.0.0.mjs"></script>
+<div id="myLandbot" style="width: 100%; height: px"></div>
+<script type="module">
+  var myLandbot = new Landbot.Container({
+    container: '#myLandbot',
+    configUrl: 'https://storage.googleapis.com/landbot.online/v3/H-3478534-FVKJL1EU6Q295FN1/index.json',
+  });
+</script>
 <footer id="footer">
 <h3>Benefits and Challenges of Artificial Intelligence</h3>
 <p><strong>Developed by Varad Avinash Sutar</strong> | ABIT | Artificial Intelligence (AI)</p>
